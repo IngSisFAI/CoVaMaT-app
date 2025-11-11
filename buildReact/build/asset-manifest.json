@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.bf7c9b94.css",
+    "main.js": "/static/js/main.d8a74f93.js",
+    "static/js/27.fe39d009.chunk.js": "/static/js/27.fe39d009.chunk.js",
+    "static/media/Central-UNCo2-scaled.jpg": "/static/media/Central-UNCo2-scaled.a6ce080129457fab0b9b.jpg",
+    "static/media/FAIF.png": "/static/media/FAIF.0a5f50f2f6da3c96e265.png",
+    "static/media/informatica.jpg": "/static/media/informatica.a53cee48a31f4bcf0341.jpg",
+    "static/media/logo COVAMATSinFondo.png": "/static/media/logo COVAMATSinFondo.addf03600ac78f60dc47.png",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.bf7c9b94.css",
+    "static/js/main.d8a74f93.js"
+  ]
+}
